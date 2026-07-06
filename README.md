@@ -139,9 +139,9 @@ ufw --force enable
 | Тип | Имя | Значение | Proxy-статус |
 |-----|-----|----------|--------------|
 | A | `example.com` | `SERVER_IP` | **DNS only** (серое облако) |
-| CNAME | `panel.example.com` | `example.com` | **DNS only** |
-| CNAME | `sub.example.com` | `example.com` | **DNS only** |
-| CNAME | `node.example.com` | `example.com` | **DNS only** |
+| A | `panel.example.com` | `example.com` | **DNS only** |
+| A | `sub.example.com` | `example.com` | **DNS only** |
+| A | `node.example.com` | `example.com` | **DNS only** |
 
 - `panel.*` — веб-панель.
 - `sub.*` — страница подписок (ссылки для клиентов).
